@@ -19,7 +19,7 @@ jobs:
         run: git config --global url.https://github.com/.insteadOf ssh://git@github.com/
         
       - name: Checkout project
-        uses: actions/checkout@v6
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         
       - name: Prepare ORT config
         # This allows us to customize the default ORT config available at
@@ -39,7 +39,7 @@ jobs:
           yq -i ". *= load(\"${GITHUB_WORKSPACE}/.github/ort/config.yml\")" config.yml
 
       - name: Run GitHub Action for ORT
-        uses: oss-review-toolkit/ort-ci-github-action@main #update this once they switched to stable versions
+        uses: oss-review-toolkit/ort-ci-github-action@086d928d24ef1653dc0777296b312fda5faaaf52
         with:
           docker-cli-args: >-
             -e ORT_ARTIFACTORY_TOKEN=${{ secrets.OSPO_ORT_ARTIFACTORY_CACHE_REPO_KEY }}
