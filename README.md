@@ -9,7 +9,7 @@ SPDX-License-Identifier: Apache-2.0
 A [NetBox](https://github.com/netbox-community/netbox) plugin for documenting NetApp ONTAP storage infrastructure alongside existing virtualization resources. This plugin is a Fork of Gabor Somogyvari's general [netbox-storage](https://github.com/viroge/netbox-storage) plugin.  
 
 [![REUSE Compliance Check](../../actions/workflows/reuse-compliance.yml/badge.svg)](../../actions/workflows/reuse-compliance.yml)
-[![OpenSSF Scorecard Score](https://api.scorecard.dev/projects/github.com/telekom/netbox-ontap/badge)](https://scorecard.dev/viewer/?uri=github.com/telekom/netbox-ontap/badge)
+[![OpenSSF Scorecard Score](https://api.scorecard.dev/projects/github.com/telekom/netbox-ontap/badge)](https://scorecard.dev/viewer/?uri=github.com/telekom/netbox-ontap)
 
 **Minimum NetBox version: 4.3.0**
 
